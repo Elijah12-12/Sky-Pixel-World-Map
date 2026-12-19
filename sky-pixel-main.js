@@ -4724,7 +4724,11 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             "Nyra": { skyPixelLabel: "Nyra", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
             "Barkha": { skyPixelLabel: "Barkha", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
             "Mehula": { skyPixelLabel: "Mehula", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
-            "Abichu": { skyPixelLabel: "Abichu", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 }
+            "Ayush": { skyPixelLabel: "Ayush", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
+            "Aniket": { skyPixelLabel: "Aniket", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
+            "Abichu": { skyPixelLabel: "Abichu", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 },
+            "Meyah (Mia)": { skyPixelLabel: "Meyah (Mia)", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 },
+            "Nanami": { skyPixelLabel: "Nanami", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 }
         };
 
         // Sky Pixel local-time regions.
@@ -4734,8 +4738,12 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             "Nyra": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Barkha": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Mehula": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Ayush": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Aniket": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Milu": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Abichu": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Meyah (Mia)": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Nanami": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "La Morley": { timeZone: "America/Vancouver", abbreviation: "PT" },
             "Bourbon": { timeZone: "America/Vancouver", abbreviation: "PT" },
             "Gumbo": { timeZone: "America/Vancouver", abbreviation: "PT" },
@@ -5138,14 +5146,14 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
                 metroHeading.style.display = 'block';
                 metroHeading.style.marginBottom = '5px';
                 metroHeading.textContent = marker.metropolitanAreaCities
-                    ? 'Milu Metropolitan Area'
+                    ? `Greater ${cleanName} Metropolitan Area`
                     : 'Metropolitan Area';
                 metroArea.appendChild(metroHeading);
 
                 const metroDetails = document.createElement('span');
                 metroDetails.textContent = marker.metropolitanAreaCities
                     ? marker.metropolitanAreaCities.join(' • ')
-                    : `Part of the ${marker.metropolitanCore} Metropolitan Area`;
+                    : `Part of the Greater ${marker.metropolitanCore} Metropolitan Area`;
                 metroArea.appendChild(metroDetails);
                 panelDescription.insertAdjacentElement('afterend', metroArea);
             }
@@ -5356,14 +5364,16 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
         // No colored glow: labels keep a clean black outline for readability.
         const skyPixelMajorCityNames = new Set([
             'Octavian', 'Harlow', 'Prunelle', 'La Morley', 'Quantum',
-            'Xhaelis', 'Razalia', 'Elowah', 'Griffin', 'Oxland', 'Milu', 'Abichu'
+            'Xhaelis', 'Razalia', 'Elowah', 'Griffin', 'Oxland', 'Milu', 'Abichu',
+            'Meyah (Mia)', 'Ayush'
         ]);
 
         const skyPixelRegionalCityNames = new Set([
             'Alouette', 'Adaline', 'Brooklyn C', 'Bourbon', 'Clementine', 'Saylor',
             'Zalex', 'Klaxikin', 'Valance', 'Oliveto', 'Ruby', 'Emmiton',
             'Reno', 'Sitkan', 'Lillooet', 'Little Ellie',
-            'Harlie', 'Eulalie', 'Eulaliè', 'Rosewood', 'Noland', 'Bellamy', 'Tayberry', 'Maria'
+            'Harlie', 'Eulalie', 'Eulaliè', 'Rosewood', 'Noland', 'Bellamy', 'Tayberry', 'Maria',
+            'Nanami', 'Aniket'
         ]);
 
         // Overall atlas label size bump. Increase these values if the whole map still
@@ -5380,7 +5390,7 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             'Brooklyn C','La Aurielle','Skyhaven','Lilo'
         ]);
         const skyPixelValanceCityNames = new Set(['Valance']);
-        const skyPixelAdalineCityNames = new Set(['Adaline','Harlie','Eulalie','Eulaliè']);
+        const skyPixelAdalineCityNames = new Set(['Adaline','Harlie','Eulalie','Eulaliè','Nanami','Aniket']);
         const skyPixelRosewoodCityNames = new Set(['Rosewood','Noland','Bellamy','Tayberry','Maria']);
         const skyPixelSmallCityNames = new Set(['Oliveto']);
         const skyPixelFeaturedCityNames = new Set([

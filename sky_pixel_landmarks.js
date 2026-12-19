@@ -221,10 +221,32 @@ window.SkyPixelLandmarkMarkers = {
       labelMinZoom: 3.05
     },
     {
+      x: -5241, z: 29045,
+      category: 'major_city', country: "Kavarr Country", popupTitle: "Ayush, KV", popupType: "Major City",
+      popupDescription: "Ayush is a metropolitan city in Kavarr Country and part of the Greater Milu Metropolitan Area.",
+      metropolitanCore: "Milu",
+      text: "Ayush, KV", secondaryLabel: "आयुष", panelSecondaryTitle: "आयुष",
+      textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 20,
+      labelMinZoom: 3.05
+    },
+    {
+      x: -6217, z: 29460,
+      category: 'regional_city', country: "Kavarr Country", popupTitle: "Aniket, KV", popupType: "City",
+      popupDescription: "Aniket is a metropolitan city in Kavarr Country and part of the Greater Milu Metropolitan Area.",
+      metropolitanCore: "Milu",
+      text: "Aniket, KV", secondaryLabel: "अनिकेत", panelSecondaryTitle: "अनिकेत",
+      textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 20,
+      labelMinZoom: 4.05
+    },
+    {
       x: -5786, z: 30094,
       category: 'major_city', popupTitle: "Milu, KV", popupType: "Major City",
       popupDescription: "Milu is a major city in the Sky Pixel Minecraft world, inspired by the dense urban character and subtropical landscape of northeastern Assam.",
-      metropolitanAreaCities: ["Nyra", "Barkha", "Mehula"],
+      metropolitanAreaCities: ["Nyra", "Barkha", "Mehula", "Ayush", "Aniket"],
       text: "Milu, KV", secondaryLabel: "মিলু, কে ভি", panelSecondaryTitle: "মিলু, কে ভি",
       textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
       textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
@@ -235,11 +257,34 @@ window.SkyPixelLandmarkMarkers = {
       x: -3966.5, z: 32594.5, y: 60,
       category: 'major_city', popupTitle: "Abichu, KV", popupType: "Major City",
       popupDescription: "Abichu is the second-largest city in Kavarr Country, located across the bay from Milu on the Tamku Coastal Flats. The humid monsoonal city is a major center for maritime trade, jungle logging, clay and rock supply, and concrete production beneath the Tibetan Range.",
+      metropolitanAreaCities: ["Meyah (Mia)", "Nanami"],
       text: "Abichu, KV", secondaryLabel: "अबिचु, केभी", panelSecondaryTitle: "अबिचु, केभी",
       textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
       textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
       offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 22,
       labelMinZoom: 2.05
+    },
+    {
+      x: -5007, z: 33108,
+      category: 'major_city', country: "Kavarr Country", popupTitle: "Meyah (Mia), KV", popupType: "Major City",
+      popupDescription: "Meyah, also known as Mia, is a metropolitan city in Kavarr Country and part of the Greater Abichu Metropolitan Area.",
+      metropolitanCore: "Abichu",
+      text: "Meyah (Mia), KV", secondaryLabel: "मिया", panelSecondaryTitle: "मिया",
+      textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 20,
+      labelMinZoom: 3.05
+    },
+    {
+      x: -4599, z: 32154,
+      category: 'regional_city', country: "Kavarr Country", popupTitle: "Nanami, KV", popupType: "City",
+      popupDescription: "Nanami is a metropolitan city in Kavarr Country and part of the Greater Abichu Metropolitan Area.",
+      metropolitanCore: "Abichu",
+      text: "Nanami, KV", secondaryLabel: "नानामी", panelSecondaryTitle: "नानामी",
+      textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 20,
+      labelMinZoom: 4.05
     },
     {
       x: -3740.5, z: 36031.5, y: 1024, category: 'mountain_peak', country: "Kavarr Country",
@@ -1444,6 +1489,39 @@ window.SkyPixelLandmarkMarkers = {
       textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
       offsetX: 0, offsetY: 16,
       font: "bold 16px Calibri,sans-serif", labelMinZoom: 4.9
+    },
+    {
+      x: -3355, z: 35576,
+      category: 'mountain_peak', country: "Kavarr Country",
+      popupTitle: "Mount Kohai", popupType: "Mountain Peak",
+      popupDescription: "Mount Kohai is a mountain peak in Kavarr Country within the Sky Pixel Minecraft world.",
+      text: "Mount Kohai", secondaryLabel: "कोहाइ हिमाल", panelSecondaryTitle: "कोहाइ हिमाल",
+      image: "icon-mountain.svg", imageAnchor: [0.5, 1], imageScale: 0.24,
+      labelFont: "italic 16px Calibri,sans-serif", textColor: "#ffffff", secondaryLabelColor: "#ffffff",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: 16, secondaryLabelOffsetY: 19, labelMinZoom: 5.1
+    },
+    {
+      x: -2686, z: -9876,
+      category: 'mountain_peak', country: "Jesla Country",
+      popupTitle: "Mount Paro", popupType: "Mountain Peak",
+      popupDescription: "Mount Paro is a mountain peak in Jesla Country within the Sky Pixel Minecraft world.",
+      text: "Mount Paro",
+      image: "icon-mountain.svg", imageAnchor: [0.5, 1], imageScale: 0.23,
+      labelFont: "italic 16px Calibri,sans-serif", textColor: "#d9d9d9",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: 16, labelMinZoom: 4.9
+    },
+    {
+      x: -1592, z: -10064,
+      category: 'water_feature', country: "Jesla Country",
+      popupTitle: "Crystal Lake", popupType: "Lake",
+      popupDescription: "Crystal Lake is a lake in Jesla Country within the Sky Pixel Minecraft world.",
+      text: "Crystal Lake",
+      image: "icon-water.svg", imageAnchor: [0.5, 1], imageScale: 0.3,
+      labelFont: "italic 18px Calibri,sans-serif", textColor: "#73c9ff",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: 16, labelMinZoom: 4.05
     },
   ]
 };
