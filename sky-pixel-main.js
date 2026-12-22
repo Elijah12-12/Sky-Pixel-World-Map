@@ -529,6 +529,67 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
                 ]
             },
             {
+                name: 'Sayang Country',
+                label: 'Sayang\n(de facto independent state)',
+                labelPoint: { x: -11374, z: 37999 },
+                capital: 'Lilith',
+                region: 'Greater Aethia region, west of the Tibetan Range',
+                founded: 'December 21, 2026',
+                establishment: 'December 21, 2026',
+                heroClass: 'sayang',
+                description: 'Sayang Country is a de facto independent state in the Greater Aethia region, west of the Tibetan Range. Its capital is Lilith. Sayang governs itself while partial political sovereignty is retained by Kavarr Country, creating a close but complex political relationship between the two states.',
+                notes: ['Founded and established on December 21, 2026.', 'Capital: Lilith.', 'Status: De facto independent state.', 'Partial political sovereignty is retained by Kavarr Country.', 'Region: Greater Aethia, west of the Tibetan Range.', 'Sayang remains closely connected to Kavarr Country.'],
+                color: 'rgba(125, 220, 255, 0.98)',
+                glow: 'rgba(125, 220, 255, 0.30)',
+                fill: 'rgba(125, 220, 255, 0.085)',
+                points: [
+                    { x: -10677.3, z: 42254.1 },
+                    { x: -9653.3, z: 41710.1 },
+                    { x: -8221.3, z: 41502.1 },
+                    { x: -7189.3, z: 41110.1 },
+                    { x: -5909.3, z: 40814.1 },
+                    { x: -5661.3, z: 40198.1 },
+                    { x: -5525.3, z: 39790.1 },
+                    { x: -5285.3, z: 39334.1 },
+                    { x: -5165.3, z: 38606.1 },
+                    { x: -5645.3, z: 37934.1 },
+                    { x: -6213.3, z: 37438.1 },
+                    { x: -6813.3, z: 37318.1 },
+                    { x: -7261.3, z: 37198.1 },
+                    { x: -7661.3, z: 36758.1 },
+                    { x: -7789.3, z: 35990.1 },
+                    { x: -7853.3, z: 35670.1 },
+                    { x: -7925.3, z: 34966.1 },
+                    { x: -8213.3, z: 34422.1 },
+                    { x: -8245.3, z: 34006.1 },
+                    { x: -8261.3, z: 33638.1 },
+                    { x: -8365.3, z: 33262.1 },
+                    { x: -8085.3, z: 32950.1 },
+                    { x: -7773.3, z: 32502.1 },
+                    { x: -7773.3, z: 32038.1 },
+                    { x: -8157.3, z: 31878.1 },
+                    { x: -9077.3, z: 31638.1 },
+                    { x: -10237.3, z: 31678.1 },
+                    { x: -10797.3, z: 31790.1 },
+                    { x: -11821.3, z: 32006.1 },
+                    { x: -12376.9, z: 31634.5 },
+                    { x: -12936.9, z: 31330.5 },
+                    { x: -13648.9, z: 31114.5 },
+                    { x: -14336.9, z: 32322.5 },
+                    { x: -15240.9, z: 33274.5 },
+                    { x: -15869, z: 34429.2 },
+                    { x: -16261, z: 35565.2 },
+                    { x: -16589, z: 38269.2 },
+                    { x: -16317, z: 40149.2 },
+                    { x: -16261.9, z: 41439.3 },
+                    { x: -15653.9, z: 41847.3 },
+                    { x: -11573.9, z: 42647.3 },
+                    { x: -11021.9, z: 42423.3 },
+                    { x: -10701.9, z: 42279.3 },
+                    { x: -10677.3, z: 42254.1 }
+                ]
+            },
+            {
                 name: 'Sapphire Country',
                 label: 'Sapphire Country',
                 capital: 'Prunelle',
@@ -662,8 +723,11 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
                 });
                 features.push(borderFeature);
 
+                const labelGeometry = country.labelPoint
+                    ? new ol.geom.Point(skyPixelCountryBorderToViewCoord(country.labelPoint))
+                    : polygon.getInteriorPoint();
                 const labelFeature = new ol.Feature({
-                    geometry: polygon.getInteriorPoint(),
+                    geometry: labelGeometry,
                     name: country.label,
                     countryName: country.name,
                     capital: country.capital,
@@ -4728,7 +4792,11 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             "Aniket": { skyPixelLabel: "Aniket", label: "Dibrugarh, Assam, India", latitude: 27.4728, longitude: 94.9120 },
             "Abichu": { skyPixelLabel: "Abichu", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 },
             "Meyah (Mia)": { skyPixelLabel: "Meyah (Mia)", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 },
-            "Nanami": { skyPixelLabel: "Nanami", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 }
+            "Nanami": { skyPixelLabel: "Nanami", label: "Tinsukia, Assam, India", latitude: 27.4886, longitude: 95.3558 },
+            "Lilith": { skyPixelLabel: "Lilith", label: "Makassar, Indonesia", latitude: -5.1477, longitude: 119.4327 },
+            "Rumi": { skyPixelLabel: "Rumi", label: "Makassar, Indonesia", latitude: -5.1477, longitude: 119.4327 },
+            "West Lilis": { skyPixelLabel: "West Lilis", label: "Makassar, Indonesia", latitude: -5.1477, longitude: 119.4327 },
+            "Yanra": { skyPixelLabel: "Yanra", label: "Makassar, Indonesia", latitude: -5.1477, longitude: 119.4327 }
         };
 
         // Sky Pixel local-time regions.
@@ -4744,6 +4812,10 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             "Abichu": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Meyah (Mia)": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "Nanami": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Lilith": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Rumi": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "West Lilis": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
+            "Yanra": { timeZone: "Asia/Kolkata", abbreviation: "IST" },
             "La Morley": { timeZone: "America/Vancouver", abbreviation: "PT" },
             "Bourbon": { timeZone: "America/Vancouver", abbreviation: "PT" },
             "Gumbo": { timeZone: "America/Vancouver", abbreviation: "PT" },
@@ -5343,7 +5415,7 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
                 SA: 'Sapphire Country',
                 KV: 'Kavarr Country',
                 VW: 'Vawlla Country',
-                KV: 'Kavarr Country'
+                SY: 'Sayang Country'
             };
 
             for (let i = 0; i < parts.length; i++) {
@@ -5365,7 +5437,7 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
         const skyPixelMajorCityNames = new Set([
             'Octavian', 'Harlow', 'Prunelle', 'La Morley', 'Quantum',
             'Xhaelis', 'Razalia', 'Elowah', 'Griffin', 'Oxland', 'Milu', 'Abichu',
-            'Meyah (Mia)', 'Ayush'
+            'Meyah (Mia)', 'Ayush', 'Lilith', 'Rumi', 'West Lilis'
         ]);
 
         const skyPixelRegionalCityNames = new Set([
@@ -5373,7 +5445,7 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             'Zalex', 'Klaxikin', 'Valance', 'Oliveto', 'Ruby', 'Emmiton',
             'Reno', 'Sitkan', 'Lillooet', 'Little Ellie',
             'Harlie', 'Eulalie', 'Eulaliè', 'Rosewood', 'Noland', 'Bellamy', 'Tayberry', 'Maria',
-            'Nanami', 'Aniket'
+            'Nanami', 'Aniket', 'Yanra'
         ]);
 
         // Overall atlas label size bump. Increase these values if the whole map still
@@ -5382,7 +5454,7 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
         const skyPixelFeaturedCityScale = 1.42;
         const skyPixelCapitalCityScale = 1.56;
         // Major non-capitals that should carry the same label prominence as Octavian.
-        const skyPixelOctavianSizeCityNames = new Set(['Milu', 'Abichu']);
+        const skyPixelOctavianSizeCityNames = new Set(['Milu', 'Abichu', 'Lilith']);
         const skyPixelMediumCityScale = 1.28;
         const skyPixelValanceCityScale = 1.16;
         const skyPixelRosewoodCityScale = 1.22;
@@ -5390,17 +5462,17 @@ document.title = UnminedMapProperties.worldName + " - " + document.title;
             'Brooklyn C','La Aurielle','Skyhaven','Lilo'
         ]);
         const skyPixelValanceCityNames = new Set(['Valance']);
-        const skyPixelAdalineCityNames = new Set(['Adaline','Harlie','Eulalie','Eulaliè','Nanami','Aniket']);
+        const skyPixelAdalineCityNames = new Set(['Adaline','Harlie','Eulalie','Eulaliè','Nanami','Aniket','Yanra']);
         const skyPixelRosewoodCityNames = new Set(['Rosewood','Noland','Bellamy','Tayberry','Maria']);
         const skyPixelSmallCityNames = new Set(['Oliveto']);
         const skyPixelFeaturedCityNames = new Set([
             'Elowah'
         ]);
         const skyPixelCapitalCityNames = new Set([
-            'La Morley', 'Quantum', 'Octavian', 'Harlow', 'L\'Eulàlia', 'Prunelle'
+            'La Morley', 'Quantum', 'Octavian', 'Harlow', 'L\'Eulàlia', 'Prunelle', 'Lilith'
         ]);
         const skyPixelFarZoomCityNames = new Set([
-            'Octavian', 'Harlow', 'La Morley', 'Quantum', 'L\'Eulàlia', 'Prunelle', 'Milu', 'Abichu'
+            'Octavian', 'Harlow', 'La Morley', 'Quantum', 'L\'Eulàlia', 'Prunelle', 'Milu', 'Abichu', 'Lilith'
         ]);
 
         function scaleSkyPixelFont(font, scale) {

@@ -287,6 +287,91 @@ window.SkyPixelLandmarkMarkers = {
       labelMinZoom: 4.05
     },
     {
+      x: -12009, z: 36417,
+      category: 'major_city', country: "Sayang Country", popupTitle: "Lilith, SY", popupType: "Capital / Major City",
+      popupDescription: "Lilith is the capital and a major city of Sayang Country, a de facto independent state with partial political sovereignty retained by Kavarr Country. The city is known for its exotic nightlife, bustling nightclubs, dense modern industrial infrastructure, and a moody monsoonal climate with significant tropical rainfall.",
+      metropolitanAreaCities: ["Rumi", "West Lilis", "Yanra"],
+      text: "Lilith, SY", secondaryLabel: "Lily-ku yang cantik", panelSecondaryTitle: "Lily-ku yang cantik",
+      textColor: "#ffffff", secondaryLabelColor: "#e5e7eb",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, secondaryLabelOffsetY: 22, labelMinZoom: 2.05
+    },
+    {
+      x: -11633, z: 37221,
+      category: 'major_city', country: "Sayang Country", popupTitle: "Rumi, SY", popupType: "Metropolitan City",
+      popupDescription: "Rumi is a metropolitan city in Sayang Country and part of the Greater Lilith Metropolitan Area.", metropolitanCore: "Lilith",
+      text: "Rumi, SY", textColor: "#ffffff", textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, labelMinZoom: 3.05
+    },
+    {
+      x: -12493, z: 36879,
+      category: 'major_city', country: "Sayang Country", popupTitle: "West Lilis, SY", popupType: "Metropolitan City",
+      popupDescription: "West Lilis is a metropolitan city in Sayang Country and part of the Greater Lilith Metropolitan Area.", metropolitanCore: "Lilith",
+      text: "West Lilis, SY", textColor: "#ffffff", textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, labelMinZoom: 3.05
+    },
+    {
+      x: -12537, z: 35718,
+      category: 'regional_city', country: "Sayang Country", popupTitle: "Yanra, SY", popupType: "Metropolitan Neighborhood",
+      popupDescription: "Yanra is a metropolitan neighborhood in Sayang Country and part of the Greater Lilith Metropolitan Area.", metropolitanCore: "Lilith",
+      text: "Yanra, SY", textColor: "#ffffff", textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4,
+      offsetX: 0, offsetY: -28, labelMinZoom: 4.05
+    },
+    {
+      x: -10594, z: 33452, category: 'mountain_range', country: "Sayang Country",
+      popupTitle: "North Malino Range", popupType: "Mountain Range", popupDescription: "The North Malino Range is a major mountain region of Sayang Country.",
+      text: "North Malino Range", image: "icon-mountain.svg", imageAnchor: [0.5, 1], imageScale: 0.22,
+      labelFont: "italic 18px Calibri,sans-serif", textColor: "#ffffff", textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 3.95
+    },
+    {
+      x: -13922, z: 36716, category: 'mountain_range', country: "Sayang Country",
+      popupTitle: "South Malino Range", popupType: "Mountain Range", popupDescription: "The South Malino Range forms a major mountain region of Sayang Country.",
+      text: "South Malino Range", image: "icon-mountain.svg", imageAnchor: [0.5, 1], imageScale: 0.22,
+      labelFont: "italic 18px Calibri,sans-serif", textColor: "#ffffff", textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 3.95
+    },
+    {
+      x: -13042, z: 40548, category: 'landmark', country: "Sayang Country", popupTitle: "Sauraka Island", popupType: "Island",
+      popupDescription: "Sauraka Island is an island of Sayang Country.", text: "Sauraka Island",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -8618, z: 39048, category: 'landmark', country: "Sayang Country", popupTitle: "Dunia yang Indah Peninsula", popupType: "Peninsula",
+      popupDescription: "Dunia yang Indah Peninsula is a coastal peninsula of Sayang Country.", text: "Dunia yang Indah Peninsula",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -11772, z: 41582, category: 'landmark', country: "Sayang Country", popupTitle: "Ibuku Island", popupType: "Island",
+      popupDescription: "Ibuku Island is an island of Sayang Country.", text: "Ibuku Island",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -8300, z: 37790, category: 'landmark', country: "Sayang Country", popupTitle: "Lahan Persawahan Peninsula", popupType: "Peninsula",
+      popupDescription: "Lahan Persawahan Peninsula is a coastal peninsula of Sayang Country.", text: "Lahan Persawahan Peninsula",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -13827, z: 32844, category: 'landmark', country: "Sayang Country", popupTitle: "Inti dari Koneksi Island", popupType: "Island",
+      popupDescription: "Inti dari Koneksi Island is an island of Sayang Country.", text: "Inti dari Koneksi Island",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -13287, z: 33606, category: 'landmark', country: "Sayang Country", popupTitle: "Mata Biru Peninsula", popupType: "Peninsula",
+      popupDescription: "Mata Biru Peninsula is a coastal peninsula of Sayang Country.", text: "Mata Biru Peninsula",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
+      x: -9779, z: 34780, category: 'landmark', country: "Sayang Country", popupTitle: "Gadisku Island", popupType: "Island",
+      popupDescription: "Gadisku Island is an island of Sayang Country.", text: "Gadisku Island",
+      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3, labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2",
+      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, labelMinZoom: 4.75
+    },
+    {
       x: -3740.5, z: 36031.5, y: 1024, category: 'mountain_peak', country: "Kavarr Country",
       popupTitle: "Mount Tinsukia", popupType: "Mountain Peak",
       popupDescription: "Mount Tinsukia is a high peak of the western Tibetan Range south of Abichu.",
@@ -472,24 +557,6 @@ window.SkyPixelLandmarkMarkers = {
       image: "icon-water.svg", imageAnchor: [0.5, 1], imageScale: 0.3,
       labelFont: "italic 18px Calibri,sans-serif", textColor: "#73c9ff", secondaryLabelColor: "#73c9ff",
       textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, secondaryLabelOffsetY: 20, labelMinZoom: 4.05
-    },
-    {
-      x: -8127.5, z: 34937.5, y: 63, category: 'water_feature', country: "Kavarr Country",
-      popupTitle: "Belbas Inlet", popupType: "Inlet",
-      popupDescription: "Belbas Inlet reaches into the western coast of Aethia near the Tibetan Range foothills.",
-      text: "Belbas Inlet", secondaryLabel: "बेलबास खाडी", panelSecondaryTitle: "बेलबास खाडी",
-      image: "icon-water.svg", imageAnchor: [0.5, 1], imageScale: 0.3,
-      labelFont: "italic 18px Calibri,sans-serif", textColor: "#73c9ff", secondaryLabelColor: "#73c9ff",
-      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, secondaryLabelOffsetY: 20, labelMinZoom: 4.05
-    },
-    {
-      x: -8761.5, z: 34783.5, y: 65, category: 'landmark', country: "Kavarr Country",
-      popupTitle: "Khawang Peninsula", popupType: "Peninsula",
-      popupDescription: "Khawang Peninsula extends along the western Aethian coast beside Belbas Inlet.",
-      text: "Khawang Peninsula", secondaryLabel: "खवाङ प्रायद्वीप", panelSecondaryTitle: "खवाङ प्रायद्वीप",
-      image: "icon-island.svg", imageAnchor: [0.5, 1], imageScale: 0.3,
-      labelFont: "bold 16px Calibri,sans-serif", textColor: "#7fe4d2", secondaryLabelColor: "#7fe4d2",
-      textStrokeColor: 'rgba(0,0,0,0.92)', textStrokeWidth: 4, offsetX: 0, offsetY: 16, secondaryLabelOffsetY: 19, labelMinZoom: 4.75
     },
     {
       x: -7210.5, z: 34316.5, y: 125, category: 'nature_reserve', country: "Kavarr Country",

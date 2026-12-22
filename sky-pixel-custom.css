@@ -959,6 +959,13 @@
                 linear-gradient(135deg, rgba(135,80,255,0.92), rgba(91,47,158,0.88) 48%, rgba(36,22,70,0.94));
         }
 
+        .sky-pixel-country-info-hero.sayang {
+            background:
+                linear-gradient(135deg, rgba(125, 220, 255, 0.34), rgba(8, 42, 65, 0.92)),
+                radial-gradient(circle at 82% 18%, rgba(196, 241, 255, 0.24), transparent 42%);
+            border-color: rgba(125, 220, 255, 0.55);
+        }
+
         .sky-pixel-country-info-hero.sapphire {
             background-image:
                 linear-gradient(180deg, rgba(10,14,22,0.04), rgba(10,14,22,0.92)),
